@@ -20,3 +20,6 @@ test_output
 .tmp
 mobile
 mysqldata
+
+output/
+quran_glyphs.sqlite
